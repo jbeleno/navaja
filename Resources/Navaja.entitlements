@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Con el «hardened runtime» macOS bloquea estos accesos si no se declaran. -->
+<plist version="1.0">
+<dict>
+    <!-- Hablar con Spotify y Música por AppleScript (notch) -->
+    <key>com.apple.security.automation.apple-events</key>
+    <true/>
+    <!-- Leer y completar recordatorios (EventKit) -->
+    <key>com.apple.security.personal-information.calendars</key>
+    <true/>
+    <!-- Cámara para el espejo del notch -->
+    <key>com.apple.security.device.camera</key>
+    <true/>
+</dict>
+</plist>
