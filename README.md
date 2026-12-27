@@ -91,3 +91,7 @@ swift test     # pruebas
 ./build.sh     # deja build/Navaja.app sin instalarla
 ```
 Cómo está hecha y cómo se publica una versión: [arquitectura](docs/arquitectura.md).
+
+## Licencia
+[MIT](LICENSE): puedes usar, cambiar y compartir el código si conservas el aviso de autoría. No cubre los
+personajes de la mascota: se descargan aparte y son de sus autores.
